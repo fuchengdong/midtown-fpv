@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lamps of Midtown · In Free Fall</title>
+<meta name="description" content="A first-person flight through a 3D reconstruction of Midtown Manhattan. Watch the full film and explore three shots.">
+<meta property="og:title" content="The Lamps of Midtown · In Free Fall">
+<meta property="og:image" content="https://fuchengdong.github.io/midtown-fpv/media/poster.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header>
+<a class="brand" href="#film"><img src="mark.svg" width="28" height="28" alt="">Midtown</a>
+<nav aria-label="Main"><a href="#overview">Overview</a><a href="#shots">Shots</a></nav>
+<a class="link" href="https://github.com/fuchengdong/midtown-fpv">GitHub ↗</a>
+</header>
+<main>
+<section class="hero" id="film" aria-label="Film preview">
+<video id="preview" muted playsinline loop preload="none" poster="media/poster.jpg" aria-hidden="true"></video>
+<div class="copy">
+<h1>The Lamps of Midtown<br>In Free Fall</h1>
+<p>A first-person flight through Midtown Manhattan, from rain-slick streets to the clock above Grand Central.</p>
+<a class="watch" data-time="0" href="media/midtown.mp4"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 1 15 8 3 15Z"/></svg>Watch film <span>01:01</span></a>
+</div>
+<button id="motion" hidden aria-label="Play preview"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1 15 8 3 15Z"/></svg></button>
+</section>
+<section class="overview" id="overview">
+<h2>From street to skyline</h2>
+<div><p>The camera follows a taxi through traffic, slips inside an airborne SUV and catches a cup of coffee in midair. When it returns to the street, a miniature taxi lands on the pavement.</p>
+<p>The 17-second sequence combines two Blender scenes. On the street, a panoramic render surrounds modeled vehicles and pavement. Inside the cabin, the cup, lid and droplets move independently. The coffee changes shape frame by frame.</p></div>
+</section>
+<section id="shots">
+<h2>Selected shots</h2>
+<div class="grid">
+<a href="media/midtown.mp4#t=7.333" data-time="7.333"><img src="media/street.jpg" width="960" height="540" alt="An SUV lifts off above the wet street"><span>Street pursuit <time>00:07</time></span></a>
+<a href="media/midtown.mp4#t=11.333" data-time="11.333"><img src="media/cabin.jpg" width="960" height="540" alt="Coffee spills from a suspended paper cup"><span>Inside the cabin <time>00:11</time></span></a>
+<a href="media/midtown.mp4#t=51" data-time="51"><img src="media/station.jpg" width="960" height="540" alt="The clock and sculptures above Grand Central Terminal"><span>Grand Central <time>00:51</time></span></a>
+</div>
+</section>
+</main>
+<footer><a href="https://fuchengdong.github.io/">Chengdong Fu ↗</a><a href="#film">Back to top ↑</a></footer>
+<dialog aria-label="The Lamps of Midtown · In Free Fall">
+<form method="dialog"><button aria-label="Close film">✕</button></form>
+<video controls playsinline preload="none" poster="media/poster.jpg" src="media/midtown.mp4"></video>
+</dialog>
+</body></html>
